@@ -1,0 +1,28 @@
+/* Page shell: frames the Canvas on a neon backdrop. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background:
+    radial-gradient(1100px 520px at 18% -8%, rgba(255, 45, 149, .34), transparent 60%),
+    radial-gradient(900px 520px at 86% 108%, rgba(0, 229, 255, .30), transparent 60%),
+    linear-gradient(160deg, #12082e 0%, #1b0f45 46%, #071a33 100%);
+  color: #f4f1ff;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+#wrap {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 10px; padding: 14px;
+}
+#game {
+  width: min(1280px, 97vw); height: auto; aspect-ratio: 16 / 9;
+  border-radius: 18px; background: #0b0620;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55),
+              0 0 0 3px rgba(255, 45, 149, .55),
+              0 0 42px rgba(0, 229, 255, .35);
+  touch-action: none; user-select: none; -webkit-user-select: none;
+}
+#hint {
+  font-size: 13px; letter-spacing: .04em; color: #cfc6ff;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, .8); text-align: center;
+}
+@media (max-width: 640px) { #hint { font-size: 11px; } #wrap { padding: 6px; } }

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>霓虹小镇大奖赛 / Neon Kart Grand Prix</title>
+<meta name="description" content="Neon Kart Grand Prix: a complete offline kart racer — 12 racers, 12 tracks in 4 cups, 10 items, drift mini-turbos, 6 modes, bilingual.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">方向键 / WASD 驾驶 · 空格漂移 · Shift 用道具 · Esc 暂停 &nbsp;|&nbsp; Arrows/WASD drive · Space drift · Shift item · Esc pause</div>
+</main>
+<!-- Classic scripts in load order (file:// safe, no network):
+     i18n, data, audio, save, track, engine, render, ui. -->
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/save.js"></script>
+<script src="js/track.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
